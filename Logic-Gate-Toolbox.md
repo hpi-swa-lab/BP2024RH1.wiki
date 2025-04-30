@@ -12,3 +12,6 @@ Start for two: has two outputs. changed through a toggle button
 
 Ziel (finish) points
 Ziel: takes one input. shows two different pictures depending on the input. has own signal for changing input to true and false
+
+
+newest version can be found in beispielquest_Logik_gatter folder Logik_Gatter (sry for that)
